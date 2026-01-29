@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Jardín de Rosas</title>
+    <style>
+        body {
+            background: linear-gradient(#ffe6f0, #fff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        .jardin {
+            text-align: center;
+            font-size: 50px;
+            animation: flotar 3s ease-in-out infinite;
+        }
+
+        @keyframes flotar {
+            0%   { transform: translateY(0); }
+            50%  { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="jardin">
+        🌹 🌹 🌹<br>
+        🌹 🌹 🌹<br>
+        🌹 🌹 🌹
+    </div>
+</body>
+</html>
